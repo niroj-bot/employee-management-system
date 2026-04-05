@@ -46,7 +46,7 @@ This application follows a basic web architecture:
 
 - Frontend: JSP, HTML, CSS
 - Backend: Java Servlet
-- Database: MySQL
+- Database: SQLite
 - Server: Apache Tomcat
 
 ---
